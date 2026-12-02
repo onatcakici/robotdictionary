@@ -1,5 +1,54 @@
 [
  {
+  "title": "MIT’s new memory system helps robots recall past tasks, succeed in 92% of attempts",
+  "url": "https://interestingengineering.com/ai-robotics/mits-robot-memory-model",
+  "source": "Interesting Engineering",
+  "date": "2026-12-02",
+  "ids": []
+ },
+ {
+  "title": "Top 10 robotics stories of November 2026",
+  "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+  "source": "The Robot Report",
+  "date": "2026-12-01",
+  "ids": []
+ },
+ {
+  "title": "Proception takes hands-first approach with Pro-1 robot",
+  "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+  "source": "The Robot Report",
+  "date": "2026-12-01",
+  "ids": []
+ },
+ {
+  "title": "How Generative Bionics built a humanoid robot in six months",
+  "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+  "source": "The Robot Report",
+  "date": "2026-12-01",
+  "ids": []
+ },
+ {
+  "title": "There’s a lot of open-source robotics data all of a sudden",
+  "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+  "source": "TechCrunch",
+  "date": "2026-12-01",
+  "ids": []
+ },
+ {
+  "title": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
+  "url": "https://robohub.org/dont-fear-the-machine-ethicists-are-here-formal-ethical-agents-and-robots-tutorial/",
+  "source": "Robohub",
+  "date": "2026-12-01",
+  "ids": []
+ },
+ {
+  "title": "A new form of memory helps robots learn complex skills",
+  "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+  "source": "MIT News",
+  "date": "2026-12-01",
+  "ids": []
+ },
+ {
   "title": "Why do some robots feel creepy? We deliberately built one to find out",
   "url": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
   "source": "Robohub",
@@ -1251,13 +1300,6 @@
   "url": "https://robohub.org/powered-by-muscle-cells-a-paper-thin-robot-swims-through-watery-maze/",
   "source": "Robohub",
   "date": "2026-10-19",
-  "ids": []
- },
- {
-  "title": "Bioinspired robot airdrops into remote waters via morphing wing-sail",
-  "url": "https://newatlas.com/robotics/albatross-robot-sail-seed-boat/",
-  "source": "New Atlas",
-  "date": "2026-10-17",
   "ids": []
  }
 ]
