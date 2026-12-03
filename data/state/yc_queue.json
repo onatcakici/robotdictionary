@@ -22,5 +22,21 @@
   "one_liner": "Robotics workforce for hotels",
   "url": "https://www.ycombinator.com/companies/vibe-robotics",
   "found": "2026-11-12"
+ },
+ {
+  "slug": "bayworks",
+  "name": "Bayworks",
+  "batch": "Fall 2026",
+  "one_liner": "Intelligence that keeps America’s vehicles running",
+  "url": "https://www.ycombinator.com/companies/bayworks",
+  "found": "2026-12-03"
+ },
+ {
+  "slug": "nutation-research",
+  "name": "Nutation Research",
+  "batch": "Fall 2026",
+  "one_liner": "Embodied super-intelligence that learns and behaves like humans",
+  "url": "https://www.ycombinator.com/companies/nutation-research",
+  "found": "2026-12-03"
  }
 ]
