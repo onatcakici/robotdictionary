@@ -1,8 +1,68 @@
 [
  {
+  "title": "Tesla targets one Cybercab every 10 seconds as Optimus eyes 2027 mass production",
+  "url": "https://interestingengineering.com/ai-robotics/tesla-cybercab-production-optimus-ai5-chip",
+  "source": "Interesting Engineering",
+  "date": "2026-12-04",
+  "ids": [
+   "optimus"
+  ]
+ },
+ {
+  "title": "China’s four-legged robot takes on icy glacier terrain to support scientific research",
+  "url": "https://interestingengineering.com/ai-robotics/china-quadruped-robot-glacier-research-expedition",
+  "source": "Interesting Engineering",
+  "date": "2026-12-04",
+  "ids": []
+ },
+ {
+  "title": "65-pound-deadlifting humanoid robot heads to US Air Force aircraft inspections",
+  "url": "https://interestingengineering.com/ai-robotics/us-air-force-digit-humanoid-robot-aircraft-inspections",
+  "source": "Interesting Engineering",
+  "date": "2026-12-04",
+  "ids": []
+ },
+ {
+  "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+  "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+  "source": "Electrek",
+  "date": "2026-12-03",
+  "ids": [
+   "optimus"
+  ]
+ },
+ {
   "title": "Robot controller trained on one million designs works across unfamiliar robotic arms",
   "url": "https://interestingengineering.com/ai-robotics/omniact-robot-controller-million-designs",
   "source": "Interesting Engineering",
+  "date": "2026-12-03",
+  "ids": []
+ },
+ {
+  "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+  "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+  "source": "The Robot Report",
+  "date": "2026-12-03",
+  "ids": []
+ },
+ {
+  "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+  "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+  "source": "The Robot Report",
+  "date": "2026-12-03",
+  "ids": []
+ },
+ {
+  "title": "Ex-NASA contractor put stolen $40,000 rover wheel on Facebook Marketplace for $2,000",
+  "url": "https://interestingengineering.com/culture/nasa-viper-rover-wheel-stolen-facebook-marketplace",
+  "source": "Interesting Engineering",
+  "date": "2026-12-03",
+  "ids": []
+ },
+ {
+  "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+  "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+  "source": "The Verge",
   "date": "2026-12-03",
   "ids": []
  },
@@ -1312,29 +1372,6 @@
   "url": "https://news.mit.edu/2026/sanaheal-makes-surgical-stitching-more-like-applying-sticky-note-1020",
   "source": "MIT News",
   "date": "2026-10-20",
-  "ids": []
- },
- {
-  "title": "The Robot I Didn’t Expect to Build",
-  "url": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
-  "source": "IEEE Spectrum",
-  "date": "2026-10-19",
-  "ids": [
-   "digit"
-  ]
- },
- {
-  "title": "Laplace Intelligence red-teams robots and self-driving cars before they hit the real world",
-  "url": "https://techcrunch.com/2026/10/19/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
-  "source": "TechCrunch",
-  "date": "2026-10-19",
-  "ids": []
- },
- {
-  "title": "Powered by muscle cells, a paper-thin robot swims through watery maze",
-  "url": "https://robohub.org/powered-by-muscle-cells-a-paper-thin-robot-swims-through-watery-maze/",
-  "source": "Robohub",
-  "date": "2026-10-19",
   "ids": []
  }
 ]
