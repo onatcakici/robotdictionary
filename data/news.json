@@ -1,5 +1,26 @@
 [
  {
+  "title": "How to choose the right perception for mobile robots",
+  "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+  "source": "The Robot Report",
+  "date": "2026-12-05",
+  "ids": []
+ },
+ {
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "source": "The Verge",
+  "date": "2026-12-05",
+  "ids": []
+ },
+ {
+  "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+  "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+  "source": "Electrek",
+  "date": "2026-12-05",
+  "ids": []
+ },
+ {
   "title": "Tesla targets one Cybercab every 10 seconds as Optimus eyes 2027 mass production",
   "url": "https://interestingengineering.com/ai-robotics/tesla-cybercab-production-optimus-ai5-chip",
   "source": "Interesting Engineering",
@@ -1373,14 +1394,5 @@
   "source": "TechCrunch",
   "date": "2026-10-22",
   "ids": []
- },
- {
-  "title": "Tesla starts Optimus robot production in California as profit falls 43%",
-  "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
-  "source": "TechCrunch",
-  "date": "2026-10-21",
-  "ids": [
-   "optimus"
-  ]
  }
 ]
