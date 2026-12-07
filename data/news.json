@@ -1,5 +1,12 @@
 [
  {
+  "title": "$20,000 robot butler helps you with your household chores",
+  "url": "https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/",
+  "source": "New Atlas",
+  "date": "2026-12-07",
+  "ids": []
+ },
+ {
   "title": "How to choose the right perception for mobile robots",
   "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
   "source": "The Robot Report",
@@ -17,6 +24,13 @@
   "title": "Xpeng puts a bullish price on its consumer humanoid robots",
   "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
   "source": "Electrek",
+  "date": "2026-12-05",
+  "ids": []
+ },
+ {
+  "title": "The Ups and Downs of Robot Sounds",
+  "url": "https://spectrum.ieee.org/robot-sounds",
+  "source": "IEEE Spectrum",
   "date": "2026-12-05",
   "ids": []
  },
@@ -1386,13 +1400,6 @@
   "url": "https://robohub.org/robot-talk-episode-167-automating-construction-with-jan-petrs/",
   "source": "Robohub",
   "date": "2026-10-23",
-  "ids": []
- },
- {
-  "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
-  "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-  "source": "TechCrunch",
-  "date": "2026-10-22",
   "ids": []
  }
 ]
