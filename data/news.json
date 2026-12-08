@@ -7,6 +7,27 @@
   "ids": []
  },
  {
+  "title": "AMD acquires robotics simulation developer Robotec.ai",
+  "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+  "source": "The Robot Report",
+  "date": "2026-12-07",
+  "ids": []
+ },
+ {
+  "title": "Inside Motional’s road to driverless robotaxis with Uber",
+  "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+  "source": "The Robot Report",
+  "date": "2026-12-07",
+  "ids": []
+ },
+ {
+  "title": "IROS 2026 – Robots, read the room",
+  "url": "https://robohub.org/iros-2026-robots-read-the-room/",
+  "source": "Robohub",
+  "date": "2026-12-07",
+  "ids": []
+ },
+ {
   "title": "How to choose the right perception for mobile robots",
   "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
   "source": "The Robot Report",
@@ -1386,20 +1407,6 @@
   "url": "https://newatlas.com/robotics/feather-star-underwater-robot/",
   "source": "New Atlas",
   "date": "2026-10-25",
-  "ids": []
- },
- {
-  "title": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
-  "url": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-  "source": "IEEE Spectrum",
-  "date": "2026-10-23",
-  "ids": []
- },
- {
-  "title": "Robot Talk Episode 167 – Automating construction, with Jan Petrš",
-  "url": "https://robohub.org/robot-talk-episode-167-automating-construction-with-jan-petrs/",
-  "source": "Robohub",
-  "date": "2026-10-23",
   "ids": []
  }
 ]
