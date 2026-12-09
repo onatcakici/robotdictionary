@@ -2050,5 +2050,41 @@
   "tw": 160,
   "th": 64,
   "added": "2026-11-08"
+ },
+ "laundroid": {
+  "file": "Ironer-folders.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ironer-folders.jpg",
+  "author": "Required attribution: Samuli Lintula with Turun Tekstiilihuolto Oy",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "w": 480,
+  "h": 360,
+  "tw": 160,
+  "th": 120,
+  "added": "2026-12-09"
+ },
+ "lev-1": {
+  "file": "SLIM half scale model (close cropped).png",
+  "page": "https://commons.wikimedia.org/wiki/File:SLIM_half_scale_model_(close_cropped).png",
+  "author": "Hms1103",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "w": 480,
+  "h": 360,
+  "tw": 160,
+  "th": 120,
+  "added": "2026-12-09"
+ },
+ "robohon": {
+  "file": "ITU Telecom World 2016 (30860217362).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ITU_Telecom_World_2016_(30860217362).jpg",
+  "author": "ITU Pictures from Geneva, Switzerland",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "w": 314,
+  "h": 360,
+  "tw": 105,
+  "th": 120,
+  "added": "2026-12-09"
  }
 }

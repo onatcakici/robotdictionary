@@ -1359,6 +1359,13 @@
   "tw": 134,
   "w": 402
  },
+ "laundroid": {
+  "added": "2026-12-09",
+  "model": "birefnet-general",
+  "ok": false,
+  "src": "commons",
+  "why": "nothing found"
+ },
  "lauron": {
   "added": "2026-11-08",
   "bottom": 0.0,
@@ -1396,6 +1403,25 @@
   "top": 0.0,
   "tw": 214,
   "w": 600
+ },
+ "lev-1": {
+  "added": "2026-12-09",
+  "bottom": 0.052,
+  "cov": 0.351,
+  "h": 677,
+  "left": 0.0,
+  "main": 1.0,
+  "model": "birefnet-general",
+  "ok": true,
+  "parts": 1,
+  "right": 0.0,
+  "s": "cf973d8c7b9b1d1d",
+  "soft": 0.029,
+  "src": "commons",
+  "th": 226,
+  "top": 0.0,
+  "tw": 240,
+  "w": 720
  },
  "lg-roboking": {
   "added": "2026-11-08",
@@ -2122,6 +2148,25 @@
   "top": 0.0,
   "tw": 185,
   "w": 556
+ },
+ "robohon": {
+  "added": "2026-12-09",
+  "bottom": 0.0,
+  "cov": 0.243,
+  "h": 720,
+  "left": 0.0,
+  "main": 1.0,
+  "model": "birefnet-general",
+  "ok": true,
+  "parts": 1,
+  "right": 0.0,
+  "s": "768ca9c78919726d",
+  "soft": 0.023,
+  "src": "commons",
+  "th": 240,
+  "top": 0.0,
+  "tw": 132,
+  "w": 395
  },
  "robonaut": {
   "added": "2026-11-08",
