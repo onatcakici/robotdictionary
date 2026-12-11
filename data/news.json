@@ -1,5 +1,42 @@
 [
  {
+  "title": "How Hai Robotics doubled its contracted robots in three months",
+  "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+  "source": "The Robot Report",
+  "date": "2026-12-10",
+  "ids": [
+   "haipick"
+  ]
+ },
+ {
+  "title": "Black Forest Labs acquires mimic robotics",
+  "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+  "source": "The Robot Report",
+  "date": "2026-12-10",
+  "ids": []
+ },
+ {
+  "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+  "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+  "source": "The Robot Report",
+  "date": "2026-12-10",
+  "ids": []
+ },
+ {
+  "title": "No GPS? No problem.",
+  "url": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+  "source": "MIT News",
+  "date": "2026-12-10",
+  "ids": []
+ },
+ {
+  "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
+  "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+  "source": "Electrek",
+  "date": "2026-12-10",
+  "ids": []
+ },
+ {
   "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
   "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
   "source": "The Robot Report",
@@ -1449,20 +1486,6 @@
   "url": "https://electrek.co/2026/10/27/musk-robotaxi-victory-waymo-austin-miles/",
   "source": "Electrek",
   "date": "2026-10-27",
-  "ids": []
- },
- {
-  "title": "Robots in society, business and culture: September 2026",
-  "url": "https://robohub.org/robots-in-society-business-and-culture-september-2026/",
-  "source": "Robohub",
-  "date": "2026-10-26",
-  "ids": []
- },
- {
-  "title": "Tesla makes another joke of its Robotaxi geofence expansion",
-  "url": "https://electrek.co/2026/10/26/tesla-robotaxi-houston-geofence-expansion-shape/",
-  "source": "Electrek",
-  "date": "2026-10-26",
   "ids": []
  }
 ]
