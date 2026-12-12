@@ -1,5 +1,40 @@
 [
  {
+  "title": "The hidden data problem holding back physical AI",
+  "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+  "source": "The Robot Report",
+  "date": "2026-12-11",
+  "ids": []
+ },
+ {
+  "title": "Why cataract surgery is an eye-opening challenge for robots",
+  "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+  "source": "The Robot Report",
+  "date": "2026-12-11",
+  "ids": []
+ },
+ {
+  "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
+  "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
+  "source": "Robohub",
+  "date": "2026-12-11",
+  "ids": []
+ },
+ {
+  "title": "Matic is making a robot with arms",
+  "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+  "source": "The Verge",
+  "date": "2026-12-11",
+  "ids": []
+ },
+ {
+  "title": "Where no man has gone before: Sandvik underground drill has a robot captain",
+  "url": "https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/",
+  "source": "Electrek",
+  "date": "2026-12-11",
+  "ids": []
+ },
+ {
   "title": "How Hai Robotics doubled its contracted robots in three months",
   "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
   "source": "The Robot Report",
@@ -1451,41 +1486,6 @@
   "url": "https://electrek.co/2026/10/28/tesla-robotaxi-houston-rocket-service-area-fake/",
   "source": "Electrek",
   "date": "2026-10-28",
-  "ids": []
- },
- {
-  "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
-  "url": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
-  "source": "IEEE Spectrum",
-  "date": "2026-10-27",
-  "ids": []
- },
- {
-  "title": "Electronic skin instantly displays touch as light",
-  "url": "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
-  "source": "New Atlas",
-  "date": "2026-10-27",
-  "ids": []
- },
- {
-  "title": "Origami-based construction method yields lightweight, load-bearing structures on architectural scales",
-  "url": "https://news.mit.edu/2026/origami-based-construction-method-yields-lightweight-load-bearing-structures-architecture-1027",
-  "source": "MIT News",
-  "date": "2026-10-27",
-  "ids": []
- },
- {
-  "title": "Waymo adds nearly 250 square miles of robotaxi coverage in 5 cities",
-  "url": "https://electrek.co/2026/10/27/waymo-expansion-250-square-miles-five-cities/",
-  "source": "Electrek",
-  "date": "2026-10-27",
-  "ids": []
- },
- {
-  "title": "Musk declares Tesla Robotaxi win over Waymo, but Waymo still drives 7x more",
-  "url": "https://electrek.co/2026/10/27/musk-robotaxi-victory-waymo-austin-miles/",
-  "source": "Electrek",
-  "date": "2026-10-27",
   "ids": []
  }
 ]
