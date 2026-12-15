@@ -1,5 +1,12 @@
 [
  {
+  "title": "Call for robot holiday videos 2026",
+  "url": "https://robohub.org/call-for-robot-holiday-videos-2026/",
+  "source": "Robohub",
+  "date": "2026-12-14",
+  "ids": []
+ },
+ {
   "title": "Ukraine tests 440-pound-payload amphibious robot in frozen conditions",
   "url": "https://interestingengineering.com/military/ukraine-tests-440-pound-amphibious-robot",
   "source": "Interesting Engineering",
@@ -38,6 +45,13 @@
   "title": "Where no man has gone before: Sandvik underground drill has a robot captain",
   "url": "https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/",
   "source": "Electrek",
+  "date": "2026-12-11",
+  "ids": []
+ },
+ {
+  "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+  "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+  "source": "IEEE Spectrum",
   "date": "2026-12-11",
   "ids": []
  },
@@ -1444,34 +1458,6 @@
   "url": "https://newatlas.com/robotics/neodradynamics-neo1-giant-hydraulic-humanoid-robot/",
   "source": "New Atlas",
   "date": "2026-11-01",
-  "ids": []
- },
- {
-  "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
-  "url": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-  "source": "IEEE Spectrum",
-  "date": "2026-10-30",
-  "ids": []
- },
- {
-  "title": "Skip the small talk: Make game-changing connections at TechCrunch Founder Summit with Braindate",
-  "url": "https://techcrunch.com/2026/10/30/skip-the-small-talk-make-game-changing-connections-at-techcrunch-founder-summit-with-braindate/",
-  "source": "TechCrunch",
-  "date": "2026-10-30",
-  "ids": []
- },
- {
-  "title": "Robot Talk Episode 168 – Advancing robotics with novel electronics, with Zlatka Stoeva",
-  "url": "https://robohub.org/robot-talk-episode-168-advancing-robotics-with-novel-electronics-with-zlatka-stoeva/",
-  "source": "Robohub",
-  "date": "2026-10-30",
-  "ids": []
- },
- {
-  "title": "Waymo picks Toyota bZ4X as its next robotaxi, starting in Japan in 2027",
-  "url": "https://electrek.co/2026/10/30/waymo-toyota-bz4x-robotaxi-japan-2027/",
-  "source": "Electrek",
-  "date": "2026-10-30",
   "ids": []
  }
 ]
