@@ -1,5 +1,79 @@
 [
  {
+  "title": "Video: Atlas humanoid robot completes full car parts sequencing task at Hyundai plant",
+  "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing",
+  "source": "Interesting Engineering",
+  "date": "2026-12-17",
+  "ids": [
+   "atlas"
+  ]
+ },
+ {
+  "title": "Transforming robot courier to hit the streets for fee-free deliveries",
+  "url": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
+  "source": "New Atlas",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "From waste to walls: Growing buildings out of seaweed",
+  "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+  "source": "MIT News",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "Anthropic extends hardware protocol to enable cross-platform industrial robot control",
+  "url": "https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics",
+  "source": "Interesting Engineering",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+  "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+  "source": "IEEE Spectrum",
+  "date": "2026-12-16",
+  "ids": []
+ },
+ {
+  "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+  "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+  "source": "The Robot Report",
+  "date": "2026-12-16",
+  "ids": []
+ },
+ {
+  "title": "The best of times, the worst of times: robotics investing in 2026",
+  "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+  "source": "The Robot Report",
+  "date": "2026-12-16",
+  "ids": []
+ },
+ {
+  "title": "Robots in society, business and culture: November 2026",
+  "url": "https://robohub.org/robots-in-society-business-and-culture-november-2026/",
+  "source": "Robohub",
+  "date": "2026-12-16",
+  "ids": []
+ },
+ {
+  "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+  "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+  "source": "Electrek",
+  "date": "2026-12-16",
+  "ids": []
+ },
+ {
+  "title": "Human delivery drivers are showing Spot the way",
+  "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+  "source": "The Robot Report",
+  "date": "2026-12-15",
+  "ids": [
+   "spot"
+  ]
+ },
+ {
   "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
   "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
   "source": "IEEE Spectrum",
@@ -14,9 +88,30 @@
   "ids": []
  },
  {
+  "title": "ABB wants AI developers to put its robots to work",
+  "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+  "source": "The Robot Report",
+  "date": "2026-12-15",
+  "ids": []
+ },
+ {
+  "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+  "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+  "source": "The Robot Report",
+  "date": "2026-12-15",
+  "ids": []
+ },
+ {
   "title": "Call for robot holiday videos 2026",
   "url": "https://robohub.org/call-for-robot-holiday-videos-2026/",
   "source": "Robohub",
+  "date": "2026-12-14",
+  "ids": []
+ },
+ {
+  "title": "Meet the robots helping FedEx deliver packages through the holidays",
+  "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+  "source": "The Robot Report",
   "date": "2026-12-14",
   "ids": []
  },
@@ -1458,20 +1553,6 @@
   "url": "https://robohub.org/muscle-coordination-can-be-mimicked-by-electric-motors-it-could-lead-to-improved-robots/",
   "source": "Robohub",
   "date": "2026-11-02",
-  "ids": []
- },
- {
-  "title": "TechCrunch Mobility: A new, bigger AV boom is here",
-  "url": "https://techcrunch.com/2026/11/01/techcrunch-mobility-a-new-bigger-av-boom-is-here/",
-  "source": "TechCrunch",
-  "date": "2026-11-01",
-  "ids": []
- },
- {
-  "title": "Monstrous 13-foot mecha craves the dangerous jobs humans avoid",
-  "url": "https://newatlas.com/robotics/neodradynamics-neo1-giant-hydraulic-humanoid-robot/",
-  "source": "New Atlas",
-  "date": "2026-11-01",
   "ids": []
  }
 ]
