@@ -1,5 +1,19 @@
 [
  {
+  "title": "New artificial muscles could finally give robots a human touch",
+  "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+  "source": "New Atlas",
+  "date": "2026-12-18",
+  "ids": []
+ },
+ {
+  "title": "3D-printed artificial muscles let soft robots bend and move like living creatures",
+  "url": "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots",
+  "source": "Interesting Engineering",
+  "date": "2026-12-18",
+  "ids": []
+ },
+ {
   "title": "Video: Atlas humanoid robot completes full car parts sequencing task at Hyundai plant",
   "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing",
   "source": "Interesting Engineering",
@@ -26,6 +40,20 @@
   "title": "Anthropic extends hardware protocol to enable cross-platform industrial robot control",
   "url": "https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics",
   "source": "Interesting Engineering",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "source": "TechCrunch",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+  "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+  "source": "Electrek",
   "date": "2026-12-17",
   "ids": []
  },
@@ -1532,27 +1560,6 @@
   "url": "https://electrek.co/2026/11/03/maximo-milestone-friendly-robot-robot-has-completed-300000-tasks/",
   "source": "Electrek",
   "date": "2026-11-03",
-  "ids": []
- },
- {
-  "title": "Tutor Intelligence raises Series B to scale model training, robot deployments",
-  "url": "https://www.therobotreport.com/tutor-intelligence-raises-series-b-to-scale-model-training-robot-deployments/",
-  "source": "The Robot Report",
-  "date": "2026-11-02",
-  "ids": []
- },
- {
-  "title": "2 days till TechCrunch Founder Summit: Boston founders don’t need a Silicon Valley address to build something big",
-  "url": "https://techcrunch.com/2026/11/02/2-days-till-techcrunch-founder-summit-boston-founders-dont-need-a-silicon-valley-address-to-build-something-big/",
-  "source": "TechCrunch",
-  "date": "2026-11-02",
-  "ids": []
- },
- {
-  "title": "Muscle coordination can be mimicked by electric motors – it could lead to improved robots",
-  "url": "https://robohub.org/muscle-coordination-can-be-mimicked-by-electric-motors-it-could-lead-to-improved-robots/",
-  "source": "Robohub",
-  "date": "2026-11-02",
   "ids": []
  }
 ]
