@@ -1,5 +1,14 @@
 [
  {
+  "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+  "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+  "source": "The Robot Report",
+  "date": "2026-12-18",
+  "ids": [
+   "atlas"
+  ]
+ },
+ {
   "title": "New artificial muscles could finally give robots a human touch",
   "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
   "source": "New Atlas",
@@ -10,6 +19,27 @@
   "title": "3D-printed artificial muscles let soft robots bend and move like living creatures",
   "url": "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots",
   "source": "Interesting Engineering",
+  "date": "2026-12-18",
+  "ids": []
+ },
+ {
+  "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+  "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+  "source": "Robohub",
+  "date": "2026-12-18",
+  "ids": []
+ },
+ {
+  "title": "China’s pollination robot transfers pollen in 10 seconds with over 70% success",
+  "url": "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers",
+  "source": "Interesting Engineering",
+  "date": "2026-12-18",
+  "ids": []
+ },
+ {
+  "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
+  "url": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
+  "source": "Electrek",
   "date": "2026-12-18",
   "ids": []
  },
@@ -54,6 +84,27 @@
   "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
   "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
   "source": "Electrek",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+  "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+  "source": "The Robot Report",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+  "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+  "source": "The Robot Report",
+  "date": "2026-12-17",
+  "ids": []
+ },
+ {
+  "title": "How to win your first customers in robotics",
+  "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+  "source": "The Robot Report",
   "date": "2026-12-17",
   "ids": []
  },
@@ -1530,36 +1581,6 @@
   "url": "https://robohub.org/aihub-coffee-corner-are-humanoids-the-future-of-embodied-ai/",
   "source": "Robohub",
   "date": "2026-11-04",
-  "ids": []
- },
- {
-  "title": "Churchill Capital XI shareholders approve $2.5B Agility Robotics humanoid SPAC",
-  "url": "https://www.therobotreport.com/agility-robotics-shareholders-approve-25b-humanoid-spac/",
-  "source": "The Robot Report",
-  "date": "2026-11-03",
-  "ids": [
-   "digit"
-  ]
- },
- {
-  "title": "Ben Waters on the latest wireless charging strategies",
-  "url": "https://www.therobotreport.com/ben-waters-on-the-latest-wireless-charging-strategies/",
-  "source": "The Robot Report",
-  "date": "2026-11-03",
-  "ids": []
- },
- {
-  "title": "New ISO interoperability standard covers collaboration among mobile robots from multiple vendors",
-  "url": "https://www.therobotreport.com/new-iso-interoperability-standard-covers-collaboration-among-mobile-robots-from-multiple-vendors/",
-  "source": "The Robot Report",
-  "date": "2026-11-03",
-  "ids": []
- },
- {
-  "title": "Maximo milestone: friendly robot has completed 300,000 tasks",
-  "url": "https://electrek.co/2026/11/03/maximo-milestone-friendly-robot-robot-has-completed-300000-tasks/",
-  "source": "Electrek",
-  "date": "2026-11-03",
   "ids": []
  }
 ]
