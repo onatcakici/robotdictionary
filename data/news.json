@@ -1,5 +1,12 @@
 [
  {
+  "title": "Guinness record-holding badminton robot stuns Chinese star Shi Yuqi before 2-1 defeat",
+  "url": "https://interestingengineering.com/ai-robotics/badminton-robot-stuns-chinese-ace-player",
+  "source": "Interesting Engineering",
+  "date": "2026-12-21",
+  "ids": []
+ },
+ {
   "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
   "source": "The Robot Report",
@@ -1372,6 +1379,13 @@
   "ids": []
  },
  {
+  "title": "AIhub coffee corner: Are humanoids the future of embodied AI?",
+  "url": "https://robohub.org/aihub-coffee-corner-are-humanoids-the-future-of-embodied-ai/",
+  "source": "Robohub",
+  "date": "2026-11-09",
+  "ids": []
+ },
+ {
   "title": "ARM Institute consortium grows to more than 500 organizations",
   "url": "https://www.therobotreport.com/arm-institute-members-grows-more-than-500-organizations/",
   "source": "The Robot Report",
@@ -1448,62 +1462,6 @@
   "url": "https://robohub.org/robot-talk-episode-169-robot-sensing-inspired-by-nature-with-dexter-shepherd/",
   "source": "Robohub",
   "date": "2026-11-06",
-  "ids": []
- },
- {
-  "title": "How did Agility Robotics perform on its first day on the stock market?",
-  "url": "https://www.therobotreport.com/how-did-agility-robotics-perform-on-its-first-day-on-the-stock-market/",
-  "source": "The Robot Report",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "How Ambi Robotics helps its customers prepare for peak season",
-  "url": "https://www.therobotreport.com/how-ambi-robotics-helps-customers-prepare-peak-season/",
-  "source": "The Robot Report",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "Chinese regulators block SoftBank’s $5.4B acquisition of ABB Robotics",
-  "url": "https://www.therobotreport.com/chinese-regulators-block-softbanks-5-4b-acquisition-of-abb-robotics/",
-  "source": "The Robot Report",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "Agility Robotics begins trading on Nasdaq",
-  "url": "https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/",
-  "source": "The Robot Report",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "Serve Robotics launches new business to become the AWS for robots",
-  "url": "https://techcrunch.com/2026/11/05/serve-robotics-launches-new-business-to-become-the-aws-for-robots/",
-  "source": "TechCrunch",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
-  "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
-  "source": "TechCrunch",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "Robot moth grows new sensor using its own blood",
-  "url": "https://newatlas.com/robotics/tartu-iit-robot-moth-artificial-blood-uv-sensor/",
-  "source": "New Atlas",
-  "date": "2026-11-05",
-  "ids": []
- },
- {
-  "title": "Clearing up a robot’s fuzzy memory",
-  "url": "https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105",
-  "source": "MIT News",
-  "date": "2026-11-05",
   "ids": []
  }
 ]
