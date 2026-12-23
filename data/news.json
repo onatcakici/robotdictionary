@@ -1,5 +1,33 @@
 [
  {
+  "title": "Happy holidays robot videos",
+  "url": "https://robohub.org/happy-holidays-robot-videos/",
+  "source": "Robohub",
+  "date": "2026-12-23",
+  "ids": []
+ },
+ {
+  "title": "Humanoid logs 222,000 robot task runs, teases new wheeled model for early 2027",
+  "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027",
+  "source": "Interesting Engineering",
+  "date": "2026-12-23",
+  "ids": []
+ },
+ {
+  "title": "Giant 2-ton Super Humanoid robot packs a massive 1,323-pound lifting capacity",
+  "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
+  "source": "Interesting Engineering",
+  "date": "2026-12-23",
+  "ids": []
+ },
+ {
+  "title": "Figure AI brings 400 humanoid robots together to learn real-world household tasks",
+  "url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
+  "source": "Interesting Engineering",
+  "date": "2026-12-23",
+  "ids": []
+ },
+ {
   "title": "Robots could plan complex movements in milliseconds with new CPU-powered method",
   "url": "https://interestingengineering.com/ai-robotics/rice-researchers-ultrafast-robot-motion-planning",
   "source": "Interesting Engineering",
@@ -10,6 +38,13 @@
   "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
   "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
   "source": "Electrek",
+  "date": "2026-12-22",
+  "ids": []
+ },
+ {
+  "title": "Robots in society, business and culture: December 2026",
+  "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
+  "source": "Robohub",
   "date": "2026-12-22",
   "ids": []
  },
@@ -1425,27 +1460,6 @@
   "url": "https://electrek.co/2026/11/08/french-carmaker-renault-wants-to-get-into-the-military-robot-business/",
   "source": "Electrek",
   "date": "2026-11-08",
-  "ids": []
- },
- {
-  "title": "Robot integration brings high-precision production to midmarket manufacturers",
-  "url": "https://www.therobotreport.com/robot-integration-brings-high-precision-production-to-midmarket-manufacturers/",
-  "source": "The Robot Report",
-  "date": "2026-11-07",
-  "ids": []
- },
- {
-  "title": "South Korea’s new humanoid robot data factory teaches real-world tasks",
-  "url": "https://interestingengineering.com/ai-robotics/south-korea-humanoid-robot-data-factory",
-  "source": "Interesting Engineering",
-  "date": "2026-11-07",
-  "ids": []
- },
- {
-  "title": "Six humanoid robots in China work 24-hour shift in a store, two fail assessment",
-  "url": "https://interestingengineering.com/ai-robotics/six-agibot-humanoid-robots-complete",
-  "source": "Interesting Engineering",
-  "date": "2026-11-07",
   "ids": []
  }
 ]
