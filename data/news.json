@@ -1,5 +1,19 @@
 [
  {
+  "title": "US-built robot skin senses sticky note’s weight, lifts strawberries uncrushed",
+  "url": "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries",
+  "source": "Interesting Engineering",
+  "date": "2026-12-24",
+  "ids": []
+ },
+ {
+  "title": "Lucid completes first Gravity robotaxi fleet ahead of Uber’s planned 2027 launch",
+  "url": "https://interestingengineering.com/transportation/lucid-gravity-robotaxi-uber-nuro-fleet",
+  "source": "Interesting Engineering",
+  "date": "2026-12-24",
+  "ids": []
+ },
+ {
   "title": "Happy holidays robot videos",
   "url": "https://robohub.org/happy-holidays-robot-videos/",
   "source": "Robohub",
@@ -24,6 +38,20 @@
   "title": "Figure AI brings 400 humanoid robots together to learn real-world household tasks",
   "url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
   "source": "Interesting Engineering",
+  "date": "2026-12-23",
+  "ids": []
+ },
+ {
+  "title": "The Top 5 Robotics Stories of 2026",
+  "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+  "source": "IEEE Spectrum",
+  "date": "2026-12-23",
+  "ids": []
+ },
+ {
+  "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+  "url": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/",
+  "source": "Electrek",
   "date": "2026-12-23",
   "ids": []
  },
@@ -1446,20 +1474,6 @@
   "url": "https://robohub.org/aihub-coffee-corner-are-humanoids-the-future-of-embodied-ai/",
   "source": "Robohub",
   "date": "2026-11-09",
-  "ids": []
- },
- {
-  "title": "ARM Institute consortium grows to more than 500 organizations",
-  "url": "https://www.therobotreport.com/arm-institute-members-grows-more-than-500-organizations/",
-  "source": "The Robot Report",
-  "date": "2026-11-08",
-  "ids": []
- },
- {
-  "title": "French carmaker Renault wants to get into the military robot business",
-  "url": "https://electrek.co/2026/11/08/french-carmaker-renault-wants-to-get-into-the-military-robot-business/",
-  "source": "Electrek",
-  "date": "2026-11-08",
   "ids": []
  }
 ]

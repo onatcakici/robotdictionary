@@ -2,7 +2,7 @@
  "name": "Robot Dictionary",
  "url": "https://robotdictionary.com/",
  "licence": "CC BY 4.0, attribution: Robot Dictionary (robotdictionary.com)",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "count": 1002,
  "entries": [
   {
@@ -24225,11 +24225,11 @@
    "yc": {
     "company": "Remy AI",
     "batch": "Winter 2026",
-    "status": "Active",
+    "status": "Inactive",
     "url": "https://www.ycombinator.com/companies/remy-ai"
    },
    "added": "2026-11-08",
-   "revised": "2026-11-08"
+   "revised": "2026-12-24"
   },
   {
    "id": "repliee-q1",
