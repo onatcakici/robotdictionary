@@ -1,5 +1,21 @@
 [
  {
+  "title": "US Army seeks to equip robotic ground vehicles with mobile air defense weapons",
+  "url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles",
+  "source": "Interesting Engineering",
+  "date": "2026-12-25",
+  "ids": []
+ },
+ {
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "source": "The Verge",
+  "date": "2026-12-24",
+  "ids": [
+   "os3"
+  ]
+ },
+ {
   "title": "US-built robot skin senses sticky note’s weight, lifts strawberries uncrushed",
   "url": "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries",
   "source": "Interesting Engineering",
@@ -10,6 +26,13 @@
   "title": "Lucid completes first Gravity robotaxi fleet ahead of Uber’s planned 2027 launch",
   "url": "https://interestingengineering.com/transportation/lucid-gravity-robotaxi-uber-nuro-fleet",
   "source": "Interesting Engineering",
+  "date": "2026-12-24",
+  "ids": []
+ },
+ {
+  "title": "Humanoid Robots Take a Step Back From Legs",
+  "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+  "source": "IEEE Spectrum",
   "date": "2026-12-24",
   "ids": []
  },
@@ -1423,57 +1446,6 @@
   "url": "https://electrek.co/2026/11/10/byds-robot-charger-plugs-itself-in-charges-evs-5-mins-video/",
   "source": "Electrek",
   "date": "2026-11-10",
-  "ids": []
- },
- {
-  "title": "Boston Dynamics adds wheels to Atlas humanoid to test whole-body control",
-  "url": "https://www.therobotreport.com/boston-dynamics-adds-wheels-to-atlas-humanoid-to-test-whole-body-control/",
-  "source": "The Robot Report",
-  "date": "2026-11-09",
-  "ids": [
-   "atlas"
-  ]
- },
- {
-  "title": "AI-assisted learning platform helps robots reason beyond literal commands",
-  "url": "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
-  "source": "MIT News",
-  "date": "2026-11-09",
-  "ids": []
- },
- {
-  "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
-  "url": "https://spectrum.ieee.org/agentic-robotics",
-  "source": "IEEE Spectrum",
-  "date": "2026-11-09",
-  "ids": []
- },
- {
-  "title": "NVIDIA launches GR00T 2 and Isaac Lab 3.0 at CoRL",
-  "url": "https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/",
-  "source": "The Robot Report",
-  "date": "2026-11-09",
-  "ids": []
- },
- {
-  "title": "How to minimize Wi-Fi roaming interruptions for autonomous mobile robots",
-  "url": "https://www.therobotreport.com/how-minimize-wi-fi-roaming-interruptions-autonomous-mobile-robots/",
-  "source": "The Robot Report",
-  "date": "2026-11-09",
-  "ids": []
- },
- {
-  "title": "Tesla launches Robotaxi in San Antonio with a 274 sq mi geofence on paper",
-  "url": "https://electrek.co/2026/11/09/tesla-robotaxi-san-antonio-launch-geofence/",
-  "source": "Electrek",
-  "date": "2026-11-09",
-  "ids": []
- },
- {
-  "title": "AIhub coffee corner: Are humanoids the future of embodied AI?",
-  "url": "https://robohub.org/aihub-coffee-corner-are-humanoids-the-future-of-embodied-ai/",
-  "source": "Robohub",
-  "date": "2026-11-09",
   "ids": []
  }
 ]
