@@ -1,5 +1,12 @@
 [
  {
+  "title": "Tesla Robotaxi drives off with missing tire, raises questions about US self-driving cars",
+  "url": "https://interestingengineering.com/transportation/video-tesla-robotaxi-wheel-miami",
+  "source": "Interesting Engineering",
+  "date": "2026-12-26",
+  "ids": []
+ },
+ {
   "title": "US Army seeks to equip robotic ground vehicles with mobile air defense weapons",
   "url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles",
   "source": "Interesting Engineering",
@@ -1360,43 +1367,6 @@
   "url": "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/",
   "source": "The Robot Report",
   "date": "2026-11-12",
-  "ids": []
- },
- {
-  "title": "Segway MUXI cargo e-bike $200 off in expanded Black Friday sale + Navimow robot deals, Anker eufy S340 4-cam kit $580, more",
-  "url": "https://electrek.co/2026/11/11/segway-muxi-cargo-e-bike-black-friday-navimow-robot-anker-eufy-s340-4-cam-kit/",
-  "source": "Electrek",
-  "date": "2026-11-11",
-  "ids": [
-   "segway-navimow"
-  ]
- },
- {
-  "title": "Serve Robotics opens robot delivery network for others to build on",
-  "url": "https://www.therobotreport.com/serve-robotics-opens-robot-delivery-network-for-others-to-build-on/",
-  "source": "The Robot Report",
-  "date": "2026-11-11",
-  "ids": []
- },
- {
-  "title": "Memories.ai builds standardized egocentric video pipeline",
-  "url": "https://www.therobotreport.com/memories-ai-builds-standardized-egocentric-video-pipeline/",
-  "source": "The Robot Report",
-  "date": "2026-11-11",
-  "ids": []
- },
- {
-  "title": "Can AI agents program industrial robots without training data? Berkeley says yes",
-  "url": "https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/",
-  "source": "The Robot Report",
-  "date": "2026-11-11",
-  "ids": []
- },
- {
-  "title": "AI100 report released: embodied AI highlighted as grand challenge",
-  "url": "https://robohub.org/ai100-report-released-embodied-ai-highlighted-as-grand-challenge/",
-  "source": "Robohub",
-  "date": "2026-11-11",
   "ids": []
  }
 ]
