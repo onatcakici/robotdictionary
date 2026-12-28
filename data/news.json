@@ -1,5 +1,40 @@
 [
  {
+  "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
+  "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+  "source": "Robohub",
+  "date": "2026-12-28",
+  "ids": []
+ },
+ {
+  "title": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
+  "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+  "source": "New Atlas",
+  "date": "2026-12-28",
+  "ids": []
+ },
+ {
+  "title": "The Pixel Tag is almost the best Android tracker around",
+  "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+  "source": "The Verge",
+  "date": "2026-12-28",
+  "ids": []
+ },
+ {
+  "title": "Voliro robot glides across ice rink without skates or wheels after three days of training",
+  "url": "https://interestingengineering.com/ai-robotics/voliro-t-drone-ice-rink-skating",
+  "source": "Interesting Engineering",
+  "date": "2026-12-27",
+  "ids": []
+ },
+ {
+  "title": "Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game",
+  "url": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals",
+  "source": "Interesting Engineering",
+  "date": "2026-12-27",
+  "ids": []
+ },
+ {
   "title": "Tesla Robotaxi drives off with missing tire, raises questions about US self-driving cars",
   "url": "https://interestingengineering.com/transportation/video-tesla-robotaxi-wheel-miami",
   "source": "Interesting Engineering",
@@ -1339,34 +1374,6 @@
   "url": "https://robohub.org/robot-talk-episode-170-robots-in-the-real-world-with-daniela-shchegelskaya/",
   "source": "Robohub",
   "date": "2026-11-13",
-  "ids": []
- },
- {
-  "title": "Elephant trunk-inspired robots bend, grip, and connect to work together in teams",
-  "url": "https://interestingengineering.com/ai-robotics/elephant-trunk-inspired-robots-reshape-themselves",
-  "source": "Interesting Engineering",
-  "date": "2026-11-12",
-  "ids": []
- },
- {
-  "title": "NVIDIA replaces CEO amid China AI and robotics concerns",
-  "url": "https://www.therobotreport.com/nvidia-replaces-ceo-amid-china-ai-and-robotics-concerns/",
-  "source": "The Robot Report",
-  "date": "2026-11-12",
-  "ids": []
- },
- {
-  "title": "Viam Launchpad aims to accelerate robotics deployments",
-  "url": "https://www.therobotreport.com/viam-launchpad-aims-to-accelerate-robotics-deployments/",
-  "source": "The Robot Report",
-  "date": "2026-11-12",
-  "ids": []
- },
- {
-  "title": "Runway’s Praxis-1 world action model for robotics is now available",
-  "url": "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/",
-  "source": "The Robot Report",
-  "date": "2026-11-12",
   "ids": []
  }
 ]
