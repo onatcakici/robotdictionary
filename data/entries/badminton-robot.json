@@ -1,0 +1,40 @@
+{
+ "id": "badminton-robot",
+ "name": "badminton robot",
+ "aka": [],
+ "section": "other",
+ "kind": "robot",
+ "maker": "",
+ "country": "",
+ "year": "",
+ "status": "",
+ "def": "Robot designed to play badminton or deliver shuttlecocks for practice.",
+ "body": [],
+ "facts": [],
+ "specs": [],
+ "see": [],
+ "refs": [
+  {
+   "label": "Wikipedia, Badminton robot",
+   "url": "https://en.wikipedia.org/wiki/Badminton_robot",
+   "kind": "wikipedia"
+  },
+  {
+   "label": "Wikidata, badminton robot (Q142951309)",
+   "url": "https://www.wikidata.org/wiki/Q142951309",
+   "kind": "wikidata"
+  }
+ ],
+ "ids": {
+  "wikidata": "Q142951309"
+ },
+ "origin": "auto",
+ "added": "2026-12-29",
+ "revised": "2026-12-29",
+ "old": [],
+ "excerpt": {
+  "text": "\n\nA badminton robot is a robot designed to play badminton or to deliver shuttlecocks for practice. During a rally, a playing robot tracks the incoming shuttle, moves its racket into position and times its stroke to return the shot over the net.",
+  "title": "Badminton robot",
+  "url": "https://en.wikipedia.org/wiki/Badminton_robot"
+ }
+}

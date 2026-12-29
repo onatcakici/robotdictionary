@@ -2,8 +2,8 @@
  "name": "Robot Dictionary",
  "url": "https://robotdictionary.com/",
  "licence": "CC BY 4.0, attribution: Robot Dictionary (robotdictionary.com)",
- "generated": "2026-12-28",
- "count": 1002,
+ "generated": "2026-12-29",
+ "count": 1003,
  "entries": [
   {
    "id": "2-xl",
@@ -3349,6 +3349,30 @@
    ],
    "added": "2026-08-14",
    "revised": "2026-11-08"
+  },
+  {
+   "id": "badminton-robot",
+   "name": "badminton robot",
+   "section": "other",
+   "kind": "robot",
+   "def": "Robot designed to play badminton or deliver shuttlecocks for practice.",
+   "refs": [
+    {
+     "label": "Wikipedia, Badminton robot",
+     "url": "https://en.wikipedia.org/wiki/Badminton_robot",
+     "kind": "wikipedia"
+    },
+    {
+     "label": "Wikidata, badminton robot (Q142951309)",
+     "url": "https://www.wikidata.org/wiki/Q142951309",
+     "kind": "wikidata"
+    }
+   ],
+   "ids": {
+    "wikidata": "Q142951309"
+   },
+   "added": "2026-12-29",
+   "revised": "2026-12-29"
   },
   {
    "id": "ballie",

@@ -4276,5 +4276,11 @@
   "id": "remy",
   "type": "revised",
   "note": "company status from the YC directory"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "badminton-robot",
+  "type": "added",
+  "note": "from Wikidata and Wikipedia"
  }
 ]

@@ -139,6 +139,7 @@ azalea/index.html
 b2-w/index.html
 b2/index.html
 badger-marty/index.html
+badminton-robot/index.html
 ballie/index.html
 banryu/index.html
 baxter/index.html
