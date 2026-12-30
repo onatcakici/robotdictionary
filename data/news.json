@@ -1,5 +1,12 @@
 [
  {
+  "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
+  "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+  "source": "Interesting Engineering",
+  "date": "2026-12-30",
+  "ids": []
+ },
+ {
   "title": "Robots can now pinpoint their location without GPS – just by looking around",
   "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
   "source": "New Atlas",
@@ -10,6 +17,20 @@
   "title": "Video: 1X’s NEO humanoid completes five-minute run in Utah’s Bonneville Salt Flats",
   "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-running-salt-flat",
   "source": "Interesting Engineering",
+  "date": "2026-12-29",
+  "ids": []
+ },
+ {
+  "title": "10 robotics funding deals worth more than $1B in 2026",
+  "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+  "source": "The Robot Report",
+  "date": "2026-12-29",
+  "ids": []
+ },
+ {
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "source": "TechCrunch",
   "date": "2026-12-29",
   "ids": []
  },
@@ -1346,20 +1367,6 @@
   "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
   "source": "IEEE Spectrum",
   "date": "2026-11-15",
-  "ids": []
- },
- {
-  "title": "Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones",
-  "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
-  "source": "Electrek",
-  "date": "2026-11-14",
-  "ids": []
- },
- {
-  "title": "Food robotics 2.0: why this time could be different",
-  "url": "https://www.therobotreport.com/food-robotics-2-0-why-this-time-could-be-different/",
-  "source": "The Robot Report",
-  "date": "2026-11-14",
   "ids": []
  }
 ]
