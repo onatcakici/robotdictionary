@@ -46,5 +46,13 @@
   "one_liner": "Deploying AI powered robots to automate complex tasks",
   "url": "https://www.ycombinator.com/companies/deploy-robotics",
   "found": "2026-12-06"
+ },
+ {
+  "slug": "prox",
+  "name": "Prox",
+  "batch": "Fall 2025",
+  "one_liner": "We're building US-made actuators for robots.",
+  "url": "https://www.ycombinator.com/companies/prox",
+  "found": "2026-12-31"
  }
 ]

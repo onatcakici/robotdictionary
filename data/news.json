@@ -1,8 +1,31 @@
 [
  {
+  "title": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
+  "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
+  "source": "Interesting Engineering",
+  "date": "2026-12-31",
+  "ids": [
+   "unitree-g1"
+  ]
+ },
+ {
   "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
   "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
   "source": "Interesting Engineering",
+  "date": "2026-12-30",
+  "ids": []
+ },
+ {
+  "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+  "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+  "source": "The Robot Report",
+  "date": "2026-12-30",
+  "ids": []
+ },
+ {
+  "title": "Robotic lab sets up and runs optics experiments on demand",
+  "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+  "source": "Robohub",
   "date": "2026-12-30",
   "ids": []
  },
@@ -1360,13 +1383,6 @@
   "url": "https://www.therobotreport.com/agile-robots-raises-500m-to-increase-production-capacity/",
   "source": "The Robot Report",
   "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "Why Skydio Built a Lopsided Drone",
-  "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-  "source": "IEEE Spectrum",
-  "date": "2026-11-15",
   "ids": []
  }
 ]
