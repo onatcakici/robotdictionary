@@ -4282,5 +4282,17 @@
   "id": "badminton-robot",
   "type": "added",
   "note": "from Wikidata and Wikipedia"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "lupex-rover",
+  "type": "revised",
+  "note": "year from Wikidata"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "rosalind-franklin",
+  "type": "revised",
+  "note": "year from Wikidata"
  }
 ]

@@ -8,7 +8,7 @@
  "kind": "rover",
  "maker": "Airbus Defence and Space for the European Space Agency",
  "country": "Europe",
- "year": "",
+ "year": "2028",
  "status": "prototype",
  "def": "European ExoMars rover built to drill two metres below the surface of Oxia Planum in search of preserved organic biosignatures.",
  "body": [
@@ -95,7 +95,7 @@
  },
  "origin": "edited",
  "added": "2026-08-14",
- "revised": "2026-11-08",
+ "revised": "2027-01-01",
  "old": [
   "rosalind"
  ]

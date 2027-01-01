@@ -6,7 +6,7 @@
  "kind": "lunar rover",
  "maker": "Mitsubishi Heavy Industries",
  "country": "Japan",
- "year": "",
+ "year": "2028",
  "status": "development",
  "def": "Tracked lunar rover from Mitsubishi Heavy Industries of Japan for the Lunar Polar Exploration Mission, weighing 350 kg and measuring 2 m long.",
  "body": [],
@@ -57,6 +57,6 @@
  },
  "origin": "edited",
  "added": "2026-11-08",
- "revised": "2026-11-08",
+ "revised": "2027-01-01",
  "old": []
 }

@@ -9,6 +9,13 @@
   ]
  },
  {
+  "title": "Is your organization ready for robots?",
+  "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+  "source": "The Robot Report",
+  "date": "2026-12-31",
+  "ids": []
+ },
+ {
   "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
   "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
   "source": "Interesting Engineering",
@@ -1327,62 +1334,6 @@
   "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
   "source": "TechCrunch",
   "date": "2026-11-17",
-  "ids": []
- },
- {
-  "title": "Watch the IROS 2026 plenary and keynote talks",
-  "url": "https://robohub.org/watch-the-iros-2026-plenary-and-keynote-talks/",
-  "source": "Robohub",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "US Army carries out 18-drone swarm attack from robot vehicle in live-fire demonstration",
-  "url": "https://interestingengineering.com/military/us-army-renegade-ugv-drone-swarm",
-  "source": "Interesting Engineering",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "US: Robots play piano and mimic movements of human eyes with artificial muscles",
-  "url": "https://interestingengineering.com/ai-robotics/us-robots-play-piano-mimic-human-eye",
-  "source": "Interesting Engineering",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "Amazon’s Zoox robotaxis are now available via Uber",
-  "url": "https://www.theverge.com/transportation/1032984/uber-zoox-robotaxi-las-vegas-launch-mgm-resorts-los-angeles",
-  "source": "The Verge",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-  "url": "https://spectrum.ieee.org/telesurgery-stroke",
-  "source": "IEEE Spectrum",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-  "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-  "source": "IEEE Spectrum",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "The hidden reason most robots fail on the factory floor",
-  "url": "https://www.therobotreport.com/the-hidden-reason-most-robots-fail-on-the-factory-floor/",
-  "source": "The Robot Report",
-  "date": "2026-11-16",
-  "ids": []
- },
- {
-  "title": "Agile Robots raises $500M to increase production capacity",
-  "url": "https://www.therobotreport.com/agile-robots-raises-500m-to-increase-production-capacity/",
-  "source": "The Robot Report",
-  "date": "2026-11-16",
   "ids": []
  }
 ]

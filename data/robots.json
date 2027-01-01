@@ -2,7 +2,7 @@
  "name": "Robot Dictionary",
  "url": "https://robotdictionary.com/",
  "licence": "CC BY 4.0, attribution: Robot Dictionary (robotdictionary.com)",
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "count": 1003,
  "entries": [
   {
@@ -16412,6 +16412,7 @@
    "kind": "lunar rover",
    "maker": "Mitsubishi Heavy Industries",
    "country": "Japan",
+   "year": "2028",
    "status": "development",
    "def": "Tracked lunar rover from Mitsubishi Heavy Industries of Japan for the Lunar Polar Exploration Mission, weighing 350 kg and measuring 2 m long.",
    "specs": [
@@ -16458,7 +16459,7 @@
     "wikidata": "Q141908977"
    },
    "added": "2026-11-08",
-   "revised": "2026-11-08"
+   "revised": "2027-01-01"
   },
   {
    "id": "luzi",
@@ -26766,6 +26767,7 @@
    "kind": "rover",
    "maker": "Airbus Defence and Space for the European Space Agency",
    "country": "Europe",
+   "year": "2028",
    "status": "prototype",
    "def": "European ExoMars rover built to drill two metres below the surface of Oxia Planum in search of preserved organic biosignatures.",
    "specs": [
@@ -26848,7 +26850,7 @@
     "wikidata": "Q3445540"
    },
    "added": "2026-08-14",
-   "revised": "2026-11-08"
+   "revised": "2027-01-01"
   },
   {
    "id": "rov-kiel-6000",
